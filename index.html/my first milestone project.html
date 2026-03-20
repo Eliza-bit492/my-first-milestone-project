@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS MILESTONE PROJECT 1</title>
+</head>
+<body>
+
+<header>
+    <h1> TS ACADEMY MILESTONE PROJECT</h1>
+    <nav>
+        <ul>
+            <li><a href="#video">Tutorial Video</a></li>
+            <li><a href="#image">UI Design Sample</a></li>
+            <li><a href="#table">Workshop Info</a></li>
+            <li><a href="#form">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- VIDEO SECTION -->
+    <section id="video">
+        <h2>Design For Beginners</h2>
+        <p>Learn UI Design Spacing Tactics</p>
+        <video controls autoplay muted loop>
+            <source src="ui-video.mp4" type=""video/mp4">
+            
+        </video>
+    </section>
+
+    <!-- IMAGE SECTION -->
+    <section id="image">
+        <h2>UI Design Sample</h2>
+        <figure>
+            <img src="ui-image.jpg" alt="UI design sample image">
+            <figcaption>This is a sample UI design for learning purposes.</figcaption>
+        </figure>
+    </section>
+
+    <!-- TABLE SECTION -->
+    <section id="table">
+        <h2>Workshop Schedule</h2>
+        <table border="1">
+            <caption>Upcoming UI Design Sessions</caption>
+            <thead>
+                <tr>
+                    <th>Topics</th>
+                    <th>Date</th>
+                    <th>Instructors</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>UI Basics</td>
+                    <td>Jan 15</td>
+                    <td>Sarah Dubem</td>
+                </tr>
+                <tr>
+                    <td>Wireframing & Prototyping</td>
+                    <td>Feb 2 </td>
+                    <td>Michael Kingsley</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- FORM SECTION -->
+    <section id="form">
+        <h2>Contact Us</h2>
+        <form>
+            <label>Full Name (10–20 characters)</label><br>
+            <input type="text" minlength="10" maxlength="20" required><br><br>
+
+            <label>Phone no (Max 11 digits)</label><br>
+            <input type="tel" maxlength="11" required><br><br>
+
+            <label>City</label><br>
+            <select required>
+                <option value="">Select City</option>
+                <option>Lagos</option>
+                <option>Abuja</option>
+                <option>Warri</option>
+                <option>Port Harcourt</option>
+                <option>Uyo</option>
+            </select><br><br>
+
+            <label>Message</label><br>
+            <textarea maxlength="100" required></textarea><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>@ 2026 UI Design Project</p>
+</footer>
+
+</body>
+</html>
